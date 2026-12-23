@@ -1,15 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A responsive weather web app that lets users search any city to view real-time temperature, humidity, and wind speed. Built with a clean gradient card UI and powered by a weather API." />
+    <meta name="description"
+        content="A responsive weather web app that lets users search any city to view real-time temperature, humidity, and wind speed. Built with a clean gradient card UI and powered by a weather API." />
     <title>Weather App | Real-Time Forecast</title>
     <link rel="icon" type="image/png" sizes="32x32" href="icon.png">
-<link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-    
+    <div class="main-container">
+        <div class="search">
+            <input type="text" placeholder="Enter city name" spellcheck="false">
+            <button><img src="images/search.png" alt="image"></button>
+        </div>
+        <div class="weather">
+            <img src="images/clouds.png" alt="image">
+            <div class="temp">23&deg;c</div>
+            <div class="city">Guwahati</div>
+            <div class="details">
+                <div class="col">
+                    <img src="images/humidity.png" alt="image">
+                    <div>
+                        <p class="humidity">58%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="images/wind.png" alt="image">
+                    <div>
+                        <p class="wind">5 km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
+
 </html>
