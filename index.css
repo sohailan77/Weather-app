@@ -6,3 +6,16 @@
   font-family: "Poppins";
   box-sizing: border-box;
 }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  background-color: #222222;
+}
+
+.main-container {
+  background: linear-gradient(135deg, #38e0a8 0%, #3a8e9e 52%, #4d5e94 100%);
+}
