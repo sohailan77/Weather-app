@@ -17,5 +17,11 @@ body {
 }
 
 .main-container {
-  background: linear-gradient(135deg, #38e0a8 0%, #3a8e9e 52%, #4d5e94 100%);
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  height: 80vmin;
+  max-height: 60rem;
+  width: 60vmin;
+  max-width: 40rem;
+  padding: 2rem 1.6rem;
+  border-radius: 1.4rem;
 }
