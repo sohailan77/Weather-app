@@ -17,6 +17,9 @@ body {
 }
 
 .main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   background: linear-gradient(135deg, #00feba, #5b548a);
   height: 80vmin;
   max-height: 60rem;
@@ -28,29 +31,83 @@ body {
 
 .search {
   display: flex;
+  gap: 0.8rem;
 }
 .search input {
-  width: 100%;
+  flex: 1;
+  height: 3rem;
+  background-color: #ebf5f8;
+  color: #3a4246;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding: 0 1.5rem;
+  border-radius: 2rem;
+}
+
+.search button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ebf5f8;
+  width: 3rem;
+  height: 3rem;
+  border: none;
+  border-radius: 50%;
+}
+
+.search button img {
+  width: 1rem;
 }
 
 .weather {
+  flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
+.weather img {
+  width: 50%;
+}
+
+.weather .temp {
+  font-size: 3.5rem;
+  font-weight: 500;
+  line-height: 5rem;
+  text-align: center;
+}
+
+.weather .city {
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 2rem;
+}
+
 .details {
   display: flex;
   justify-content: space-between;
   width: 100%;
+  margin-bottom: 1rem;
 }
 
 .col {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
 }
+
 .col img {
   align-self: self-start;
+  width: 20%;
+}
+
+.col div p:first-child {
+  font-size: 1.5rem;
+  line-height: 1.5rem;
+}
+.col div p:last-child {
+  font-size: 0.8rem;
 }
