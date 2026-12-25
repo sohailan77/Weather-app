@@ -60,6 +60,16 @@ body {
   width: 1rem;
 }
 
+.search button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.12s ease;
+}
+
+.search button:active {
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
 .weather {
   flex: 1;
   display: flex;
@@ -228,7 +238,6 @@ body {
     font-size: 3vw;
   }
 }
-
 
 @media screen and (min-width: 1550px) {
   html {
