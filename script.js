@@ -25,3 +25,5 @@ cityName.addEventListener("keydown", (evt) => {
     checkWeather(cityName.value);
   }
 });
+
+checkWeather("Guwahati");
