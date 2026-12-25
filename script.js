@@ -17,12 +17,22 @@ async function checkWeather(city) {
 }
 
 btn.addEventListener("click", () => {
-  checkWeather(cityName.value);
+  const city = cityName.value.trim();
+  if (city) {
+    checkWeather(city);
+  } else {
+    alert("😮 Please enter a city name first.");
+  }
 });
 
 cityName.addEventListener("keydown", (evt) => {
   if (evt.key === "Enter") {
-    checkWeather(cityName.value);
+    const city = cityName.value.trim();
+    if (city) {
+      checkWeather(city);
+    } else {
+      alert("😮 Please enter a city name first.");
+    }
   }
 });
 
