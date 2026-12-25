@@ -22,9 +22,7 @@ body {
   justify-content: center;
   background: linear-gradient(135deg, #00feba, #5b548a);
   height: 40rem;
-  /* max-height: 60rem; */
   width: 30rem;
-  /* max-width: 40rem; */
   padding: 2rem 1.6rem;
   border-radius: 1.4rem;
 }
@@ -55,6 +53,7 @@ body {
   border: none;
   outline: none;
   border-radius: 50%;
+  cursor: pointer;
 }
 
 .search button img {
