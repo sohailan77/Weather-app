@@ -17,7 +17,7 @@ function getWeatherImage(cloudiness, weatherMain) {
 async function checkWeather(city) {
   const response = await fetch(`${apiUrl}${city}&appid=${apiKey}`);
   if (!response.ok) {
-    alert("City not found");
+    alert("🫥 City not found");
     return;
   }
   const data = await response.json();
