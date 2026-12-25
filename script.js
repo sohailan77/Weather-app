@@ -16,6 +16,10 @@ function getWeatherImage(cloudiness, weatherMain) {
 }
 async function checkWeather(city) {
   const response = await fetch(`${apiUrl}${city}&appid=${apiKey}`);
+  if (!response.ok) {
+    alert("City not found");
+    return;
+  }
   const data = await response.json();
   document.querySelector(".city").textContent = data.name;
   document.querySelector(".temp").textContent =
@@ -26,8 +30,6 @@ async function checkWeather(city) {
     data.clouds.all,
     data.weather[0].main,
   );
-  console.log(data.clouds.all);
-  console.log(data);
 }
 
 btn.addEventListener("click", () => {
