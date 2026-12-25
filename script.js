@@ -5,6 +5,19 @@ const apiKey = "01a6ad490b9423c8e36c4e8ff56f473c";
 const apiUrl =
   "https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
 
+function getWeatherImage(cloudiness) {
+  if (cloudiness > 80) {
+    return "images/clouds.png";
+  } else if (cloudiness > 50) {
+    return "images/drizzle.png";
+  } else if (cloudiness > 20) {
+    return "images/mist.png";
+  } else if (cloudiness > 5) {
+    return "images/clear.png";
+  } else {
+    return "images/clear.png";
+  }
+}
 async function checkWeather(city) {
   const response = await fetch(`${apiUrl}${city}&appid=${apiKey}`);
   const data = await response.json();
@@ -13,7 +26,8 @@ async function checkWeather(city) {
     `${Math.round(data.main.temp)}°c`;
   document.querySelector(".humidity").textContent = `${data.main.humidity}%`;
   document.querySelector(".wind").textContent = `${data.wind.speed} km/h`;
-  console.log(data);
+  document.querySelector(".weather img").src = getWeatherImage(data.clouds.all);
+  console.log(data.clouds.all);
 }
 
 btn.addEventListener("click", () => {
